@@ -1,7 +1,7 @@
 <div align="center">
   <img src="src/assets/sideload-logo.png" alt="Sideload Store Logo" width="96" height="96" />
   <h1>Sideload Store</h1>
-  <p>A Windows desktop app store I built for discovering, downloading, and tracking GitHub Releases.</p>
+  <p>A fast Windows desktop app store for discovering, downloading, and tracking GitHub Releases.</p>
 
   <p>
     <img src="https://img.shields.io/badge/Tauri-v2-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri v2" />
@@ -14,21 +14,30 @@
 
 ---
 
-## Why I Built This
+## Download & Quick Start (Portable)
 
-I download a lot of open-source Windows tools directly from GitHub Releases, and keeping track of which version I have installed or hunting through dozens of `.tar.gz`, macOS, and Linux assets just to find the right `.exe` got tedious fast.
+Sideload Store ships as a standalone portable Windows `.exe` with no installation required.
 
-So I built **Sideload Store** to turn GitHub Releases into a lightweight desktop app store. I can browse a curated catalog, paste any GitHub repo URL or `owner/repo` slug, grab the right Windows binary without digging through asset lists, and check all my tracked apps for updates in one place.
+1. Download the latest portable `.exe` from the [GitHub Releases](https://github.com/koushub/sideload-store/releases) page.
+2. Double-click the executable to launch. No installer or setup wizard needed.
 
 ---
 
-## What I Implemented
+## Why Sideload Store
 
-- **Curated Catalog & Remote Sync:** I bundled a starter [`Catalog/catalog.json`](Catalog/catalog.json) with category filters and featured picks. I also added an optional remote catalog URL setting that checks GitHub once every 7 days on startup and highlights newly added repos with a **New** badge.
-- **Windows-First Asset Ranking:** I wrote a release asset classifier in Rust that ranks `.exe` installers, `.msi` packages, portable `.zip`/`.7z` builds, plugins, and extensions at the top while pushing macOS, Linux, mobile, and checksum files down.
-- **Background Download Manager:** Downloads stream in the background into `Downloads/Sideload Store/<repo-name>/` (or any custom folder I pick in Settings). I included live progress tracking, cancellation, automatic `.part` cleanup, non-overwriting filenames like `app (1).exe`, and local folder detection so already-downloaded files show **In Folder** and **Open in Folder**.
-- **Version Tracking & Pre-releases:** I implemented numeric semver comparison, local persistence for tracked apps, a global pre-release toggle, and a one-click **Check All Updates** flow.
-- **GitHub Device Flow Sign-In:** Unauthenticated GitHub API calls cap out at 60 requests/hour, so I integrated GitHub's OAuth Device Flow (plus an optional Personal Access Token fallback) to unlock 5,000 requests/hour.
+Grabbing open-source Windows apps directly from GitHub Releases usually means sifting through dozens of `.tar.gz`, macOS, and Linux attachments just to find the right installer, and manually checking back for updates.
+
+Sideload Store turns GitHub Releases into a lightweight desktop app store. Browse a curated catalog, paste any GitHub repository URL or `owner/repo` slug, download Windows builds directly, and check tracked apps for updates in one place.
+
+---
+
+## Features
+
+- **Curated Catalog & Remote Sync:** Ships with a bundled [`Catalog/catalog.json`](Catalog/catalog.json) featuring category filters and featured picks. Optionally syncs with a remote raw `catalog.json` URL every 7 days on startup and highlights newly added repositories with a **New** badge.
+- **Windows-First Asset Ranking:** Filters and ranks release attachments in Rust so `.exe` installers, `.msi` packages, portable `.zip`/`.7z` builds, plugins, and extensions appear at the top, while macOS, Linux, mobile, and checksum files stay out of the way.
+- **Background Download Manager:** Streams downloads into `Downloads/Sideload Store/<repo-name>/` (or a custom directory) with live progress, cancellation, automatic `.part` cleanup, non-overwriting filenames (`app (1).exe`), and local folder detection (**In Folder** / **Open in Folder**).
+- **Version Tracking & Pre-releases:** Compares semantic versions numerically, persists tracked apps locally, supports global pre-release toggling, and provides one-click **Check All Updates**.
+- **GitHub Device Flow Sign-In:** Integrates GitHub's OAuth Device Flow (plus an optional Personal Access Token fallback) to raise the GitHub API rate limit from 60 to 5,000 requests/hour.
 
 ---
 
@@ -39,10 +48,10 @@ So I built **Sideload Store** to turn GitHub Releases into a lightweight desktop
 | ![Discover Catalog](docs/screenshots/Discover%20Catalog.jpg) | ![App Detail View](docs/screenshots/App%20Detail%20View.jpg) |
 | *Curated catalog with category filters, new repo alerts, and GitHub search* | *Windows-ranked release assets, local folder detection, and README viewer* |
 
-| Tracked Apps | Settings |
-| :---: | :---: |
-| ![Tracked Apps View](docs/screenshots/Tracked%20Apps%20View.jpg) | ![Settings View](docs/screenshots/Settings%20View.jpg) |
-| *Installed version tracking with one-click update checks* | *GitHub Device Flow auth, custom download folder, and remote catalog sync* |
+| Tracked Apps |
+| :---: |
+| ![Tracked Apps View](docs/screenshots/Tracked%20Apps%20View.jpg) |
+| *Installed version tracking with one-click update checks* |
 
 ---
 
@@ -56,7 +65,7 @@ So I built **Sideload Store** to turn GitHub Releases into a lightweight desktop
 
 ## Running Locally
 
-You'll need [Node.js](https://nodejs.org/) (v18+), [Rust](https://www.rust-lang.org/tools/install), and the Tauri v2 [Windows prerequisites](https://v2.tauri.app/start/prerequisites/) (MSVC build tools and WebView2).
+Requires [Node.js](https://nodejs.org/) (v18+), [Rust](https://www.rust-lang.org/tools/install), and the Tauri v2 [Windows prerequisites](https://v2.tauri.app/start/prerequisites/) (MSVC build tools and WebView2).
 
 ```bash
 # Install dependencies
@@ -65,15 +74,15 @@ npm install
 # Start the app in dev mode
 npm run tauri dev
 
-# Build the Windows installer & executable
+# Build the production executable
 npm run tauri build
 ```
 
 ---
 
-## How I Manage the Catalog
+## Updating the Catalog
 
-The curated app list lives in [`Catalog/catalog.json`](Catalog/catalog.json), where each app entry looks like this:
+The curated app list lives in [`Catalog/catalog.json`](Catalog/catalog.json), where each entry follows this format:
 
 ```json
 {
@@ -86,4 +95,4 @@ The curated app list lives in [`Catalog/catalog.json`](Catalog/catalog.json), wh
 }
 ```
 
-Whenever I want to add new apps without rebuilding the desktop app, I update `Catalog/catalog.json` and push it to GitHub. Since the **Discover Catalog** setting points to the raw `catalog.json` URL (`https://raw.githubusercontent.com/koushub/sideload-store/main/Catalog/catalog.json`), the app picks up new entries on its weekly check (or when I hit refresh) and flags them in Discover.
+Updating `Catalog/catalog.json` and pushing to GitHub publishes new apps without needing to ship a new binary. Pointing the remote catalog URL to `https://raw.githubusercontent.com/koushub/sideload-store/main/Catalog/catalog.json` lets Sideload Store pick up new entries automatically on its weekly check and highlight them in **Discover**.
