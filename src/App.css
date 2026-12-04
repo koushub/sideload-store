@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #121212;
+  --color-surface: #1b1b1d;
+  --color-surface-border: #2a2a2d;
+  --color-bone: #f3f3ee;
+  --color-sage: #c5d6d0;
+  --color-coral: #ff6b57;
+  --color-periwinkle: #7b7ef8;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #121212;
+    color: #f3f3ee;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #ff6b57;
+    color: #121212;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #121212;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2e2e32;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #424248;
+  }
+}
+
+.font-display-condensed {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+/* Scoped styling for GitHub-rendered HTML READMEs */
+.readme-html {
+  color: #d4d4d8;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.readme-html h1,
+.readme-html h2,
+.readme-html h3,
+.readme-html h4 {
+  color: #f3f3ee;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.readme-html h1 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  border-bottom: 1px solid #2a2a2d;
+  padding-bottom: 0.35rem;
+}
+
+.readme-html h2 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  border-bottom: 1px solid #2a2a2d;
+  padding-bottom: 0.25rem;
+}
+
+.readme-html p {
+  margin-top: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.readme-html ul,
+.readme-html ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-left: 1.35rem;
+}
+
+.readme-html ul {
+  list-style-type: disc;
+}
+
+.readme-html ol {
+  list-style-type: decimal;
+}
+
+.readme-html li {
+  margin-top: 0.25rem;
+}
+
+.readme-html a {
+  color: #ff6b57;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 107, 87, 0.5);
+  text-underline-offset: 2px;
+}
+
+.readme-html a:hover {
+  color: #ff8575;
+}
+
+.readme-html img {
+  display: inline-block;
+  max-width: 100%;
+  max-height: 22rem;
+  height: auto;
+  border-radius: 0.75rem;
+  object-fit: contain;
+}
+
+.readme-html code {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  background-color: #121212;
+  color: #c5d6d0;
+  border: 1px solid #2a2a2d;
+  border-radius: 0.375rem;
+  padding: 0.125rem 0.375rem;
+}
+
+.readme-html pre {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  border: 1px solid #2a2a2d;
+  background-color: #121212;
+  padding: 0.875rem;
+}
+
+.readme-html pre code {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.readme-html blockquote {
+  margin: 0.75rem 0;
+  border-left: 2px solid #7b7ef8;
+  background-color: #121212;
+  padding: 0.5rem 0.875rem;
+  color: #a1a1aa;
+}
+
+.readme-html table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.75rem;
+  background-color: #121212;
+  border: 1px solid #2a2a2d;
+  border-radius: 0.75rem;
+}
+
+.readme-html th,
+.readme-html td {
+  border: 1px solid #2a2a2d;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.readme-html th {
+  background-color: #161618;
+  color: #f3f3ee;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+}
+
+.readme-html hr {
+  border-color: #2a2a2d;
+  margin: 1rem 0;
+}
+
+.readme-html .anchor,
+.readme-html svg.octicon-link {
+  display: none;
+}

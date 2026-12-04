@@ -1,0 +1,474 @@
+[
+  {
+    "id": "stream-tube-desktop",
+    "name": "Stream-Tube-Desktop",
+    "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+    "category": "Media & Streaming",
+    "featured": true,
+    "tagline": "Native YouTube client with SponsorBlock, DeArrow, and Return YouTube Dislike."
+  },
+  {
+    "id": "streambert",
+    "name": "streambert",
+    "repo": "truelockmc/streambert",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Media streaming app for movies, series, anime, and more."
+  },
+  {
+    "id": "cs3d",
+    "name": "Windows CloudStream",
+    "repo": "lelouchcodes11/cs3d",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Desktop CloudStream client for movies, series, and anime."
+  },
+  {
+    "id": "nuviodesktop",
+    "name": "Nuvio",
+    "repo": "NuvioMedia/NuvioDesktop",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Desktop media streaming client."
+  },
+  {
+    "id": "nuvio-htpc",
+    "name": "Nuvio-HTPC",
+    "repo": "UmbraProjects/Nuvio-HTPC",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "HTPC-oriented Nuvio media streaming client."
+  },
+  {
+    "id": "stremio-kai",
+    "name": "Stremio Kai",
+    "repo": "allecsc/Stremio-Kai",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Enhanced Stremio desktop client."
+  },
+  {
+    "id": "anymex",
+    "name": "AnymeX",
+    "repo": "RyanYuuki/AnymeX",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Cross-platform anime and media tracking/streaming client."
+  },
+  {
+    "id": "sozo",
+    "name": "sozo",
+    "repo": "professorDeveloper/sozo",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime/media streaming and discovery client."
+  },
+  {
+    "id": "lumin-hikari",
+    "name": "Hikari",
+    "repo": "codegeasse1/lumin-Hikari",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime/media client."
+  },
+  {
+    "id": "nuviocodeinexo",
+    "name": "NuvioCodeineXO",
+    "repo": "codeineXO/NuvioCodeineXO",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime addon/client for Nuvio."
+  },
+  {
+    "id": "koma-stream",
+    "name": "Koma-Stream",
+    "repo": "Braedennn/Koma-Stream",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime streaming client."
+  },
+  {
+    "id": "aniview",
+    "name": "aniview",
+    "repo": "ebrahimHakimuddin/aniview",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime viewing client."
+  },
+  {
+    "id": "colosseum",
+    "name": "Colosseum",
+    "repo": "kingoftheseas56/Colosseum",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Media streaming and browsing client."
+  },
+  {
+    "id": "skystream",
+    "name": "skystream",
+    "repo": "akashdh11/skystream",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Media streaming client."
+  },
+  {
+    "id": "dxbi-stremio",
+    "name": "dxbi-stremio",
+    "repo": "notdxbi/dxbi-stremio",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Netflix-style streaming app compatible with Stremio addons."
+  },
+  {
+    "id": "vysetv",
+    "name": "VyseTV",
+    "repo": "ayman700-UX/VyseTV",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Streaming and TV media client."
+  },
+  {
+    "id": "animelab",
+    "name": "animelab",
+    "repo": "loeuf237/animelab",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime media client."
+  },
+  {
+    "id": "seanime",
+    "name": "seanime",
+    "repo": "5rahim/seanime",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Self-hosted media server and anime client."
+  },
+  {
+    "id": "shonenx",
+    "name": "ShonenX",
+    "repo": "roshancodespace/ShonenX",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Anime library tracker and client with AniList and MAL integration."
+  },
+  {
+    "id": "tonkatsu-box",
+    "name": "tonkatsu_box",
+    "repo": "hacan359/tonkatsu_box",
+    "category": "Media & Streaming",
+    "featured": false,
+    "tagline": "Organize retro games, movies, TV shows & anime with visual boards."
+  },
+  {
+    "id": "nanoyomi",
+    "name": "NanoYomi",
+    "repo": "SELECT-stupidity-FROM-discord/NanoYomi",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Native desktop manga reader supporting Mihon/Tachiyomi extensions."
+  },
+  {
+    "id": "suwayomi-tsumiru",
+    "name": "Suwayomi-Tsumiru",
+    "repo": "Suwayomi/Suwayomi-Tsumiru",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Manga reader client for Suwayomi."
+  },
+  {
+    "id": "deepsync",
+    "name": "DeepSync",
+    "repo": "Arthurpendragon9876/DeepSync",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Manga, light-novel reader and anime client with tracker sync."
+  },
+  {
+    "id": "foxlations",
+    "name": "Foxlations",
+    "repo": "Foxlations/Foxlations",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Manga and light novel reading/translation tool."
+  },
+  {
+    "id": "komga",
+    "name": "komga",
+    "repo": "gotson/komga",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Media server for comics, manga, BDs, magazines, and ebooks."
+  },
+  {
+    "id": "readest",
+    "name": "Readest",
+    "repo": "readest/readest",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Feature-rich ebook reader for EPUB, MOBI, CBZ, PDF, and more."
+  },
+  {
+    "id": "moku",
+    "name": "Moku",
+    "repo": "moku-project/Moku",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Cross-platform desktop app for manga, light novels, and anime."
+  },
+  {
+    "id": "mangayomi",
+    "name": "Mangayomi",
+    "repo": "kodjodevf/mangayomi",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Free and open-source app for reading manga, novels, and anime."
+  },
+  {
+    "id": "riwaq-reader",
+    "name": "Leaflet (Riwaq-Reader)",
+    "repo": "TheMostafaOsamaDev/Riwaq-Reader",
+    "category": "Manga & Ebooks",
+    "featured": false,
+    "tagline": "Cross-platform ebook reader."
+  },
+  {
+    "id": "lx-music-desktop",
+    "name": "lx-music-desktop",
+    "repo": "lyswhut/lx-music-desktop",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Desktop music player."
+  },
+  {
+    "id": "antra",
+    "name": "Antra",
+    "repo": "anandprtp/Antra",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Desktop music client."
+  },
+  {
+    "id": "ytm-rs",
+    "name": "ytm-rs",
+    "repo": "grapedjuice/ytm-rs",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "YouTube Music desktop client."
+  },
+  {
+    "id": "bitchord-desktop-revived",
+    "name": "BitChord-Desktop-Revived",
+    "repo": "Bntagaaa/BitChord-Desktop-Revived",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Revived BitChord desktop music client."
+  },
+  {
+    "id": "musike",
+    "name": "musike",
+    "repo": "Ernani1234/musike",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Desktop music player."
+  },
+  {
+    "id": "meiro",
+    "name": "meiro",
+    "repo": "elianiva/meiro",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Music player client."
+  },
+  {
+    "id": "astra",
+    "name": "astra",
+    "repo": "audiophile-astra",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Audiophile music player with gapless playback, parametric EQ, AutoEQ, and DSP visualizers."
+  },
+  {
+    "id": "midi-visualizer",
+    "name": "midi-visualizer",
+    "repo": "stianlaa/midi-visualizer",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Visualizes played notes on the circle of fifths."
+  },
+  {
+    "id": "wave-roll",
+    "name": "wave-roll",
+    "repo": "crescent-stdio/wave-roll",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Interactive library for comparative MIDI piano roll visualization and playback."
+  },
+  {
+    "id": "pro-wave",
+    "name": "Pro-Wave",
+    "repo": "fabox-os/Pro-Wave",
+    "category": "Music & Audio",
+    "featured": false,
+    "tagline": "Music production DAW in Rust with egui, MIDI/audio regions, piano roll, and synth."
+  },
+  {
+    "id": "qbittorrent-enhanced-edition",
+    "name": "qBittorrent Enhanced Edition",
+    "repo": "c0re100/qBittorrent-Enhanced-Edition",
+    "category": "Downloaders & Torrents",
+    "featured": true,
+    "tagline": "Enhanced qBittorrent build with anti-leech and IP/peer filtering features."
+  },
+  {
+    "id": "libreget",
+    "name": "libreget",
+    "repo": "OpenSelena/libreget",
+    "category": "Downloaders & Torrents",
+    "featured": false,
+    "tagline": "Open-source download manager & media toolbox built with Tauri 2.0, Rust, and Svelte."
+  },
+  {
+    "id": "egm-downloader",
+    "name": "EGM-Downloader",
+    "repo": "egmtm/EGM-Downloader",
+    "category": "Downloaders & Torrents",
+    "featured": false,
+    "tagline": "Desktop downloader utility."
+  },
+  {
+    "id": "stirling-pdf",
+    "name": "Stirling-PDF",
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "category": "PDF & Docs",
+    "featured": false,
+    "tagline": "PDF manipulation and document processing toolkit."
+  },
+  {
+    "id": "pdfcraft",
+    "name": "PdfCraft",
+    "repo": "storytold/pdfcraft",
+    "category": "PDF & Docs",
+    "featured": false,
+    "tagline": "Open-source PDF reader and editor written in pure Rust."
+  },
+  {
+    "id": "winrust",
+    "name": "WinRust",
+    "repo": "Lemxy/WinRust",
+    "category": "System & File Tools",
+    "featured": true,
+    "tagline": "Windows shell replacement in Rust with taskbar, file manager, NTFS search, and cleaner."
+  },
+  {
+    "id": "rustyfiles",
+    "name": "rustyfiles",
+    "repo": "gelenmedya/rustyfiles",
+    "category": "System & File Tools",
+    "featured": false,
+    "tagline": "Fast file manager with tabs, dual panes, archive browsing, and previews in Rust."
+  },
+  {
+    "id": "photogimp",
+    "name": "PhotoGIMP",
+    "repo": "Diolinux/PhotoGIMP",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Photoshop-style patch and layout preset for GIMP 3+."
+  },
+  {
+    "id": "rembg",
+    "name": "rembg",
+    "repo": "danielgatis/rembg",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Tool to remove backgrounds from images."
+  },
+  {
+    "id": "zerium",
+    "name": "zerium",
+    "repo": "1Step621/zerium",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Video editor tool."
+  },
+  {
+    "id": "recordly",
+    "name": "Recordly",
+    "repo": "webadderallorg/Recordly",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Demo video recording tool for software and product showcases."
+  },
+  {
+    "id": "screencraft",
+    "name": "ScreenCraft",
+    "repo": "MarshallNickolauson/ScreenCraft",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Screen recorder and editor with auto-zoom, captions, and built-in compressor."
+  },
+  {
+    "id": "obs-studio",
+    "name": "OBS Studio",
+    "repo": "obsproject/obs-studio",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Free and open-source software for live streaming and screen recording."
+  },
+  {
+    "id": "file-converter-pro",
+    "name": "File-Converter-Pro",
+    "repo": "Hyacinthe-primus/File-Converter-Pro",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "File conversion utility."
+  },
+  {
+    "id": "android-dex",
+    "name": "Android-Dex",
+    "repo": "Shrey113/Android-Dex",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Android desktop mirroring and controls for Windows, Linux, and macOS."
+  },
+  {
+    "id": "pake",
+    "name": "Pake",
+    "repo": "tw93/Pake",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Turn any website into a lightweight desktop app."
+  },
+  {
+    "id": "openidea",
+    "name": "openidea",
+    "repo": "l0ng-ai/openidea",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Open-source Rust IDE project inspired by IntelliJ IDEA."
+  },
+  {
+    "id": "yapfast",
+    "name": "yapfast",
+    "repo": "yapfast/yapfast",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Lightweight native Discord client written in Rust (~30 MB idle RAM)."
+  },
+  {
+    "id": "obscura",
+    "name": "obscura",
+    "repo": "h4ckf0r0day/obscura",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Headless browser for AI agents and web scraping."
+  },
+  {
+    "id": "kiri",
+    "name": "kiri",
+    "repo": "libracoder/kiri",
+    "category": "Utilities & Dev Tools",
+    "featured": false,
+    "tagline": "Fast container runtime for macOS, Windows, and Linux."
+  }
+]
