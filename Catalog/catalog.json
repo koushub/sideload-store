@@ -1,5 +1,13 @@
 [
   {
+    "id": "zapfast",
+    "name": "Zapfast",
+    "repo": "crmne/zapfast",
+    "category": "Communication",
+    "featured": false,
+    "tagline": "ZapFast: a fast, native WhatsApp client in Rust and egui"
+  },
+  {
     "id": "stream-tube-desktop",
     "name": "Stream-Tube-Desktop",
     "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
@@ -451,7 +459,7 @@
     "id": "yapfast",
     "name": "yapfast",
     "repo": "yapfast/yapfast",
-    "category": "Utilities & Dev Tools",
+    "category": "Communication",
     "featured": false,
     "tagline": "Lightweight native Discord client written in Rust (~30 MB idle RAM)."
   },
