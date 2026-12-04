@@ -27,5 +27,7 @@ src-tauri/target/
 
 # Local catalog editor & scratch scripts
 Catalog/update-catalog.html
+Catalog/push-catalog.bat
+push-catalog.bat
 catalogue.txt
 dev.bat
